@@ -1,0 +1,30 @@
+{
+  "asr.onnx": {
+    "size": 105582738,
+    "sha": "bb4375f8210302adb608293ed9c0ab9f91e3e48b31b72e317a33dfb20116d194"
+  },
+  "decoder.onnx": {
+    "size": 233195626,
+    "sha": "2c0c76aa7578946668105f6b49b88e88d8aaf7060ed0fb08af880cd2413779e0"
+  },
+  "encoder.onnx": {
+    "size": 419120483,
+    "sha": "5cde664eacba07a62f198857ec6c06e09572b1ebb77c8137f1fa99ac604a3a28"
+  },
+  "mel.bin": {
+    "size": 262656,
+    "sha": "ffc0db02732698d079607b53ec972a8b6e42ee8d7e317cd8be365acfa6185f06"
+  },
+  "tokens.bin": {
+    "size": 3135506,
+    "sha": "1eee16788743afc2a0708aeff286f8f126c0b2bed7ee166a1a9bed1e427bfa5d"
+  },
+  "vad.onnx": {
+    "size": 2204103,
+    "sha": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+  },
+  "zh.bin": {
+    "size": 78304,
+    "sha": "31d38ec9c5ec69e436ddcb142f66c2d36879575b239a911f502770783e93eba5"
+  }
+}
