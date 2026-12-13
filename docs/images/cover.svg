@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="name caption">
+<title id="name">维语翻译器 · 译见天山</title>
+<desc id="caption">夜色中的天山、杏橙色的太阳与湖蓝色声波。Android 离线维吾尔语听力与双语字幕。</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".33"><stop stop-color="#091735"/><stop offset=".53" stop-color="#102b58"/><stop offset="1" stop-color="#1b6191"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#ffc087" stop-opacity=".79"/><stop offset=".41" stop-color="#f6a368" stop-opacity=".28"/><stop offset="1" stop-color="#efab86" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sun" x2=".2" y2="1"><stop stop-color="#ffde92"/><stop offset="1" stop-color="#ff7b45"/></linearGradient>
+  <linearGradient id="ridge" x1=".5" x2=".5" y2="1"><stop stop-color="#d8fbff"/><stop offset=".41" stop-color="#4dc5e9"/><stop offset="1" stop-color="#124d8a"/></linearGradient>
+  <linearGradient id="shadow" x1="0" x2="1" y2=".6"><stop stop-color="#3787b1"/><stop offset=".7" stop-color="#135489"/><stop offset="1" stop-color="#103963"/></linearGradient>
+  <linearGradient id="mist" x1="0" x2="1" y2=".15"><stop stop-color="#194676"/><stop offset=".56" stop-color="#2bc9c4"/><stop offset="1" stop-color="#98efc5"/></linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#449fb8"/><stop offset=".32" stop-color="#195781"/><stop offset="1" stop-color="#112b50"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="#0a1c3e"/><stop offset=".32" stop-color="#0a1c3e" stop-opacity=".95"/><stop offset=".58" stop-color="#0a1c3e" stop-opacity="0"/></linearGradient>
+  <linearGradient id="audio"><stop stop-color="#48bfff"/><stop offset=".56" stop-color="#6ff0da"/><stop offset="1" stop-color="#ceffbb"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="368" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="368" fill="url(#sky)"/>
+  <circle cx="991" cy="150" r="261" fill="url(#light)"/>
+  <g fill="#eefaff">
+
+
+
+<circle cx="605" cy="33" r="0.9" opacity="0.57"/>
+
+<circle cx="535" cy="15" r="0.7" opacity="0.70"/>
+<circle cx="979" cy="50" r="1.8" opacity="0.42"/>
+
+<circle cx="577" cy="176" r="1.6" opacity="0.62"/>
+<circle cx="238" cy="20" r="1.6" opacity="0.74"/>
+
+
+<circle cx="474" cy="16" r="1.5" opacity="0.82"/>
+
+<circle cx="806" cy="45" r="0.6" opacity="0.45"/>
+<circle cx="1050" cy="22" r="1.3" opacity="0.25"/>
+
+<circle cx="275" cy="22" r="1.2" opacity="0.59"/>
+
+
+
+<circle cx="705" cy="114" r="1.1" opacity="0.35"/>
+<circle cx="1184" cy="173" r="1.7" opacity="0.85"/>
+
+
+<circle cx="746" cy="60" r="1.7" opacity="0.56"/>
+<circle cx="634" cy="200" r="1.6" opacity="0.30"/>
+
+
+<circle cx="300" cy="14" r="0.7" opacity="0.27"/>
+
+
+<circle cx="32" cy="19" r="1.0" opacity="0.83"/>
+<circle cx="1076" cy="39" r="0.6" opacity="0.75"/>
+
+
+<circle cx="704" cy="70" r="0.6" opacity="0.41"/>
+<circle cx="1053" cy="159" r="1.5" opacity="0.60"/>
+
+
+<circle cx="454" cy="21" r="1.3" opacity="0.22"/>
+
+<circle cx="330" cy="24" r="1.6" opacity="0.69"/>
+
+<circle cx="1120" cy="127" r="1.4" opacity="0.65"/>
+
+
+<circle cx="224" cy="19" r="1.0" opacity="0.78"/>
+
+<circle cx="411" cy="28" r="0.5" opacity="0.24"/>
+
+<circle cx="689" cy="19" r="1.0" opacity="0.86"/>
+<circle cx="745" cy="197" r="0.9" opacity="0.63"/>
+
+<circle cx="882" cy="98" r="1.5" opacity="0.57"/>
+<circle cx="1188" cy="156" r="1.1" opacity="0.51"/>
+<circle cx="362" cy="16" r="1.4" opacity="0.83"/>
+
+
+
+
+
+
+<circle cx="408" cy="23" r="1.2" opacity="0.78"/>
+
+  </g>
+  <g fill="none" stroke="#e3f9ff" opacity=".18">
+    <path d="M643 215Q704 44 967 40T1246 18"/>
+    <path d="M624 210Q695 19 959 26T1249 -6"/>
+    <path d="M611 190Q695 2 943 11T1217 -17"/>
+  </g>
+  <circle cx="992" cy="119" r="49" fill="url(#sun)"/>
+  <path d="M440 244L566 164 613 182 679 130 735 178 826 154 932 202 997 157 1038 162 1126 106 1202 159V321H440Z" fill="#699dc0"/>
+  <path d="M982 185L1126 106 1103 133 1114 134 1064 163 1049 158Z M598 195L679 130 704 151 680 144 656 163 649 160Z" fill="#c4e7ef"/>
+  <path d="M1016 198L1126 106 1110 146 1142 131 1206 160V242Z" fill="#377da7"/>
+  <path d="M427 266L595 208 645 214 716 162 746 167 845 70 888 116 900 121 994 206 1062 164 1207 249V318H425Z" fill="url(#ridge)"/>
+  <path d="M845 70L837 124 807 150 792 188 754 219 825 186 797 232 934 258 1027 233 900 121 888 116Z" fill="url(#shadow)"/>
+  <path d="M604 230L716 162 746 167 845 70 888 116 900 121 961 179 910 151 890 133 889 146 859 116 866 139 845 113 832 130 827 125 802 144 780 172 791 149 741 195 759 172 715 179 697 191 704 181Z" fill="#f4fbff"/>
+  <path d="M844 70L845 113 866 139 859 116 889 146 890 133 910 151 961 179 900 121 888 116Z" fill="#badcf1"/>
+  <path d="M618 253L699 203 756 181 720 210 669 238ZM754 220L792 188 807 150 823 139 797 199ZM851 174L901 212 873 199Z" fill="#96e7f6" opacity=".75"/>
+  <path d="M898 249L1061 164 1142 185 1212 149V289Z" fill="#2f94b8"/>
+  <path d="M979 208L1061 164 1135 184 1081 178 1090 185 1064 181 1033 196 1038 188Z" fill="#ceeff1"/>
+  <path d="M450 285Q624 284 772 222T1010 218Q1106 232 1207 183V301H450Z" fill="url(#mist)"/>
+  <path d="M460 241Q586 221 711 253T962 239Q1059 202 1205 262V330H460Z" fill="#14628b"/>
+  <path d="M580 243Q696 289 866 276T1204 217V316H565Z" fill="#11395f"/>
+  <path d="M442 289H1200V368H442Z" fill="url(#water)"/>
+  <path d="M632 289H1162M747 296H947M963 294H1055" fill="none" stroke="#9ceceb" opacity=".84" stroke-width="2"/>
+  <path d="M885 336h10 M1096 334h10 M1183 317h16 M828 335h21 M989 352h23 M1147 345h47 M712 354h24 M1095 305h25 M811 310h16 M859 327h52 M732 313h37 M1042 343h46 M711 313h9 M847 351h24 M797 307h11 M1008 340h42 M828 339h15 M759 341h27 M795 337h8 M1106 329h8 M1093 347h8 M927 309h43 M1150 335h24 M1057 354h10 M751 352h14 M757 331h9 M1047 311h30 M939 326h51 M1058 332h41 M706 303h28 M1058 326h19 M993 332h28" fill="none" stroke="#98cee5" stroke-width="1.7" stroke-linecap="round" opacity=".45"/>
+  <path d="M392 248L471 226 568 244 673 279 808 300 661 307 844 336 921 368H396Z" fill="#0c284d"/>
+  <path d="M1202 254L1090 296 1024 300 1126 314 941 355 874 368H1202Z" fill="#0c2447"/>
+  <path d="M0 0H1200V368H0Z" fill="url(#fade)"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif">
+    <text x="80" y="87" fill="#84efde" font-size="24" font-weight="600" letter-spacing="4">译见天山</text>
+    <path d="M216 69v21" stroke="#7396ad" stroke-width="1.5"/>
+    <text x="238" y="86" fill="#c5dfef" font-size="19" font-family="Arial,sans-serif" font-weight="600" letter-spacing="3">ANDROID</text>
+    <text x="75" y="184" fill="#f7fbff" font-size="78" font-weight="700" letter-spacing="3">维语翻译器</text>
+    <text x="81" y="241" fill="#d4e7f7" font-size="28" letter-spacing="1.6">离线识别 · 维汉双语字幕</text>
+  </g>
+  <path d="M83 294.5v7 M93 293v10 M103 290v16 M113 293.5v9 M123 286.5v23 M133 280v36 M143 289v18 M153 291v14 M163 286.5v23 M173 293v10 M183 289v18 M193 281v34 M203 274.5v47 M213 285.5v25 M223 279.5v37 M233 287.5v21 M243 290.5v15 M253 288.5v19 M263 282v32 M273 288v20 M283 291v14 M293 293v10 M303 289v18 M313 292v12 M323 294.5v7" fill="none" stroke="url(#audio)" stroke-width="6" stroke-linecap="round"/>
+</g>
+</svg>
